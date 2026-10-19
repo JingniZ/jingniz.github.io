@@ -51,6 +51,17 @@ const research = [
     detail: "",
     links: [],
   },
+  {
+    number: "05",
+    status: "Working paper",
+    title:
+      "Does Public Research Support Integrate Knowledge? Evidence from Electric Vehicle Innovation",
+    authors: "",
+    summary:
+      "Examines whether government-supported EV inventions integrate knowledge across firms and technological fields and contribute to subsequent innovation.",
+    detail: "",
+    links: [],
+  },
 ];
 
 const teaching = [
@@ -268,9 +279,12 @@ export default function Home() {
             </div>
             <div className="project-cards">
               <article>
-                <span>Knowledge networks</span>
-                <h3>Does Government Support Knowledge Spillovers? The Evidence from Electric Vehicle Innovation</h3>
-                <p>Dissertation project</p>
+                <span>EV charging infrastructure</span>
+                <h3>Weighing Costs and Benefits: How Local Governments Revise Zoning Regulations for Electric Vehicle Charging Infrastructure</h3>
+              </article>
+              <article>
+                <span>Policy learning and diffusion</span>
+                <h3>Policy Learning under Fire: The Diffusion of Wildfire-Mitigation Policies among California Public Utilities</h3>
               </article>
             </div>
           </div>
