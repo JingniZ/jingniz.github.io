@@ -21,6 +21,30 @@ const research = [
     number: "02",
     status: "Working paper",
     title:
+      "Does Public Research Support Integrate Knowledge? Evidence from Electric Vehicle Innovation",
+    authors: "",
+    summary:
+      "Examines whether government-supported EV inventions integrate knowledge across firms and technological fields and contribute to subsequent innovation.",
+    detail:
+      "Innovation depends on coordinating expertise across organizations and technological fields. I examine whether government-supported inventions draw on a broader knowledge base and provide stronger foundations for subsequent innovation. In this study, I combine European Patent Office patent records with U.S. government-interest statements to identify electric vehicle inventions with disclosed federal funding support. Using a sample of 311 matched pairs of U.S. granted patents involving companies, I compare supported inventions with similar inventions without observed support and trace their knowledge connections through patent citations. Supported inventions draw a larger share of their knowledge from other institutional sectors, combine a modestly more diverse mix of technological knowledge, and connect to a broader history of earlier inventions. They draw 6.3 percentage points more knowledge from other types of organizations and build on a 17.6 percent larger body of earlier inventions. They also feature more prominently in later patent citations and connect to a wider network of subsequent inventions. These associations align with a coordination role for government support, suggesting that public funding may help researchers integrate knowledge across organizations and technological fields and focus on shared technological problems. The study offers a broader basis for evaluating public research support by examining the knowledge that inventions bring together and the foundations they provide for later technological development.",
+    links: [],
+  },
+  {
+    number: "03",
+    status: "Under review at Journal of Public Administration Research and Theory",
+    title:
+      "From Accumulated Experience to Program Delivery: Relational Governance in Quasi-Market Implementation",
+    authors: "with Yiying Chen",
+    summary:
+      "Studies when relational governance improves policy achievement in public programs delivered through third-party organizations.",
+    detail:
+      "How do relationships with market intermediaries shape program delivery when government neither contracts with nor directly controls the organizations responsible for implementation? Existing research largely examines contemporaneous relational conditions within public contracts. We instead theorize accumulated relational experience as an informal governance resource in regulatory and certification-based programs. Repeated agency-intermediary exchange should improve delivery by developing program-specific knowledge, mutual expectations, and communication routines, with greater benefits when formal governance is least able to address implementation demands. We test this argument using an installer-quarter panel of 890 firms participating in New York State solar incentive programs from 2003 to 2025 and a shift-share instrumental-variable design. Accumulated agency-specific experience increases subsequent program-supported capacity; the effect is stronger when projects require more sustained coordination, provider markets are more concentrated, and intermediaries serve more disadvantaged communities. The findings extend relational governance beyond contracting, demonstrate the importance of measuring relationships cumulatively, and identify when accumulated relationships make a larger contribution to third-party implementation.",
+    links: [],
+  },
+  {
+    number: "04",
+    status: "Under review at Public Budgeting and Finance",
+    title:
       "Electric Vehicle Road-Use Tax Design and the Fiscal Sustainability of Electrification",
     authors: "",
     summary:
@@ -30,37 +54,13 @@ const research = [
     links: [],
   },
   {
-    number: "03",
-    status: "Working paper",
-    title:
-      "From Repeated Interaction to Program Delivery: Relational Governance in Quasi-Market Implementation",
-    authors: "with Yiying Chen",
-    summary:
-      "Studies when relational governance improves policy achievement in public programs delivered through third-party organizations.",
-    detail:
-      "How do relationships with market intermediaries shape program delivery when government neither contracts with nor directly controls the organizations responsible for implementation? Existing research largely examines contemporaneous relational conditions within public contracts. We instead theorize accumulated relational experience as an informal governance resource in regulatory and certification-based programs. Repeated agency-intermediary exchange should improve delivery by developing program-specific knowledge, mutual expectations, and communication routines, with greater benefits when formal governance is least able to address implementation demands. We test this argument using an installer-quarter panel of 890 firms participating in New York State solar incentive programs from 2000 to 2025 and a shift-share instrumental-variable design. Accumulated agency-specific experience increases subsequent program-supported capacity; the effect is stronger when projects require more sustained coordination, provider markets are more concentrated, and intermediaries serve more disadvantaged communities. The findings extend relational governance beyond contracting, demonstrate the importance of measuring relationships cumulatively, and identify when accumulated relationships make a larger contribution to third-party implementation.",
-    links: [],
-  },
-  {
-    number: "04",
+    number: "05",
     status: "Working paper",
     title:
       "Electric Vehicle Adoption and State Gasoline Tax Revenue in the United States",
     authors: "with Pengju Zhang",
     summary: "",
     detail: "",
-    links: [],
-  },
-  {
-    number: "05",
-    status: "Working paper",
-    title:
-      "Does Public Research Support Integrate Knowledge? Evidence from Electric Vehicle Innovation",
-    authors: "",
-    summary:
-      "Examines whether government-supported EV inventions integrate knowledge across firms and technological fields and contribute to subsequent innovation.",
-    detail:
-      "Innovation depends on coordinating expertise across organizations and technological fields. I examine whether government-supported inventions draw on a broader knowledge base and provide stronger foundations for subsequent innovation. In this study, I combine European Patent Office patent records with U.S. government-interest statements to identify electric vehicle inventions with disclosed federal funding support. Using a sample of 311 matched pairs of U.S. granted patents involving companies, I compare supported inventions with similar inventions without observed support and trace their knowledge connections through patent citations. Supported inventions draw a larger share of their knowledge from other institutional sectors, combine a modestly more diverse mix of technological knowledge, and connect to a broader history of earlier inventions. They draw 6.3 percentage points more knowledge from other types of organizations and build on a 17.6 percent larger body of earlier inventions. They also feature more prominently in later patent citations and connect to a wider network of subsequent inventions. These associations align with a coordination role for government support, suggesting that public funding may help researchers integrate knowledge across organizations and technological fields and focus on shared technological problems. The study offers a broader basis for evaluating public research support by examining the knowledge that inventions bring together and the foundations they provide for later technological development.",
     links: [],
   },
 ];
