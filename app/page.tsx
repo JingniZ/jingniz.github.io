@@ -1,7 +1,7 @@
 const research = [
   {
     number: "01",
-    status: "Under review at Research Policy",
+    status: "Under revise & resubmit at Research Policy",
     title:
       "Driving Innovation: The Policy Tools Powering Electric Vehicle Technological Inventions",
     authors: "with David Popp",
