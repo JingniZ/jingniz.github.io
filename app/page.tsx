@@ -31,7 +31,7 @@ const research = [
   },
   {
     number: "03",
-    status: "Under review at Journal of Public Administration Research and Theory",
+    status: "Under review at Public Administration Review",
     title:
       "From Accumulated Experience to Program Delivery: Relational Governance in Quasi-Market Implementation",
     authors: "with Yiying Chen",
